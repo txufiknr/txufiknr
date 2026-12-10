@@ -20,67 +20,16 @@
 
 ## About
 
-I'm a software engineer and founder of **[TARRA Soft](https://tarra-soft.vercel.app/)**. I build software products and systems across mobile, web, backend infrastructure, and applied AI.
+I'm a software engineer and founder of **[TARRA Soft](https://tarra-soft.vercel.app/)**, an independent technology company focused on useful software products, AI-native experiences, and scalable digital systems.
 
-I enjoy working across the product lifecycle: understanding problems, designing pragmatic architectures, building reliable applications, and shipping features that create real value.
+I work across the product lifecycle—from understanding real problems and designing pragmatic architectures to building reliable applications and shipping solutions that create value.
 
-- **Founder:** [TARRA Soft](https://tarra-soft.vercel.app/) — an independent technology and software company.
-- **Currently building:** [TarraPOS](https://tarrapos-backoffice.vercel.app/) — an AI-native, offline-first point-of-sale ecosystem for merchants.
-- **Also building:** [Twistloom](https://twistloom-web.vercel.app/) — an AI-native interactive storytelling platform.
-- **Interested in:** AI/LLM engineering, full-stack development, cross-platform applications, API design, and product architecture.
-- **Portfolio & profile:** [Personal website](https://txufiknr.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/taufik-nur-rahmanda/)
+- 🚀 **Building:** [TarraPOS](https://tarrapos-backoffice.vercel.app/) — an AI-native, offline-first point-of-sale ecosystem for merchants.
+- ✨ **Creating:** [Twistloom](https://twistloom-web.vercel.app/) — an AI-native interactive storytelling platform.
+- 🧠 **Exploring:** AI/LLM engineering, multi-provider orchestration, full-stack development, cross-platform apps, and API architecture.
+- 🌐 **TARRA Soft:** [Website](https://tarra-soft.vercel.app/) · [All links](https://linktr.ee/tarrasoft)
+- 👨‍💻 **Find me:** [Personal website](https://txufiknr.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/taufik-nur-rahmanda/)
 
-## TARRA Soft
-
-<p align="center">
-  <a href="https://tarra-soft.vercel.app/">
-    <img src="https://img.shields.io/badge/TARRA%20Soft-Official%20Website-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="TARRA Soft official website" />
-  </a>
-  <a href="https://linktr.ee/tarrasoft">
-    <img src="https://img.shields.io/badge/TARRA%20Soft-All%20Links-A78BFA?style=for-the-badge&logo=linktree&logoColor=white" alt="TARRA Soft links" />
-  </a>
-</p>
-
-TARRA Soft focuses on building useful software products and technology solutions, with an interest in AI-native experiences, automation, and scalable digital systems.
-
-- [Official website](https://tarra-soft.vercel.app/)
-- [Linktree — social profiles and other links](https://linktr.ee/tarrasoft)
-
-## Featured Projects
-
-### 1. TarraPOS — AI-native Point of Sale
-
-<p align="center">
-  <a href="https://tarrapos-backoffice.vercel.app/">
-    <img src="https://img.shields.io/badge/Explore-TarraPOS%20Backoffice-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore TarraPOS Backoffice" />
-  </a>
-</p>
-
-**TarraPOS** is an AI-native, offline-first POS ecosystem being developed for modern merchants in Indonesia and across ASEAN. The product direction combines reliable frontline operations with connected ordering, business management, and AI-assisted workflows.
-
-**Core technologies:** Flutter · Dart · Bun · Hono · Hono RPC · SvelteKit · PostgreSQL
-
-[Visit TarraPOS Backoffice](https://tarrapos-backoffice.vercel.app/)
-
-### 2. Twistloom — AI-native Interactive Storytelling
-
-<p align="center">
-  <a href="https://twistloom-web.vercel.app/">
-    <img src="projects/twistloom-logo.png?raw=true" width="100" alt="Twistloom logo" />
-  </a>
-</p>
-
-**Twistloom** is an interactive storytelling platform where readers can explore and shape stories through AI-powered narrative experiences. It combines narrative design, adaptive story systems, and multi-LLM orchestration.
-
-<p align="center">
-  <a href="https://twistloom-web.vercel.app/">
-    <img src="projects/twistloom.jpg?raw=true" width="100%" alt="Twistloom platform preview" />
-  </a>
-</p>
-
-[Visit Twistloom](https://twistloom-web.vercel.app/)
-
----
 
 ## Technology Stack
 
@@ -124,13 +73,40 @@ The tools below represent technologies I've worked with across professional expe
 - Embeddings and semantic retrieval
 - AI-assisted product experiences and workflow design
 
+
+---
+
+## Featured Projects
+
+### 1. TarraPOS — AI-native Point of Sale
+
+<p align="center">
+  <a href="https://tarrapos-backoffice.vercel.app/">
+    <img src="projects/tarrapos.jpeg" width="100%" alt="TarraPOS product preview" />
+  </a>
+</p>
+
+**TarraPOS** is an AI-native, offline-first POS ecosystem being developed for modern merchants in Indonesia and across ASEAN. It combines reliable frontline operations with connected ordering, business management, and AI-assisted workflows.
+
+**Core technologies:** Flutter · Dart · Bun · Hono · Hono RPC · SvelteKit · PostgreSQL
+
+[Visit TarraPOS Backoffice](https://tarrapos-backoffice.vercel.app/)
+
+### 2. Twistloom — AI-native Interactive Storytelling
+
+<p align="center">
+  <a href="https://twistloom-web.vercel.app/">
+    <img src="projects/twistloom.jpg?raw=true" width="100%" alt="Twistloom platform preview" />
+  </a>
+</p>
+
+**Twistloom** is an interactive storytelling platform where readers can explore and shape stories through AI-powered narrative experiences. It combines narrative design, adaptive story systems, and multi-LLM orchestration.
+
+[Visit Twistloom](https://twistloom-web.vercel.app/)
+
 ---
 
 ## GitHub
-
-<p align="center">
-
-</p>
 
 <p align="center">
   <img
