@@ -129,15 +129,14 @@ The tools below represent technologies I've worked with across professional expe
 ## GitHub
 
 <p align="center">
+
+</p>
+
+<p align="center">
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=txufiknr&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&icon_color=7c3aed&text_color=c4b5fd&include_all_commits=true"
-    alt="Taufik's GitHub statistics"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=txufiknr&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&text_color=c4b5fd&langs_count=8&hide=css"
-    alt="Most used programming languages"
+    src="yukari/4042346.png"
+    width="180"
+    alt="Yukari illustration"
   />
 </p>
 
@@ -172,6 +171,9 @@ The tools below represent technologies I've worked with across professional expe
   </a>
   <a href="https://linktr.ee/tarrasoft">
     <img src="https://img.shields.io/badge/TARRA%20Soft-Linktree-A78BFA?style=for-the-badge&logo=linktree&logoColor=white" alt="TARRA Soft Linktree" />
+  </a>
+  <a href="https://play.google.com/store/apps/dev?id=7554821831783338570">
+    <img src="https://img.shields.io/badge/Google%20Play-Developer%20Page-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play developer page" />
   </a>
 </p>
 
